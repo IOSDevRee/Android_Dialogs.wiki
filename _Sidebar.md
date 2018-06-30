@@ -2,6 +2,6 @@
 
 Wiki Android_Dialogs
 
-* [Simple Dialog](https://github.com/IOSDevRee/Android_Dialogs/Wiki/SimpleDialog)
+* [Simple Dialog](https://github.com/IOSDevRee/Android_Dialogs)
 * [Semi Simple Dialog](https://github.com/IOSDevRee/Android_Dialogs/Wiki/SemiSimple)
 * [Complex Dialog](https://github.com/IOSDevRee/Android_Dialogs/Wiki/ComplexDialog)
